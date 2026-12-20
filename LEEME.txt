@@ -1,0 +1,15 @@
+SITIO WEB: SEGURIDAD DIGITAL
+Archivos:
+- index.html: página de inicio
+- datos.html: protección de datos personales
+- seguridad.html: seguridad de cuentas y dispositivos
+- peligros.html: riesgos y engaños en internet
+- acoso.html: ciberacoso y cómo actuar
+- buenas-practicas.html: ciudadanía digital responsable
+- styles.css: estilos y colores compartidos
+
+Para visualizarlo:
+1. Extrae el archivo ZIP.
+2. Abre index.html con un navegador.
+3. Usa el menú superior para visitar las seis páginas.
+No requiere instalación ni conexión a internet.
